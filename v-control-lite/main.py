@@ -435,7 +435,8 @@ class SistemaPortariaHibrido:
                     pass
 
     def get_db(self):
-        return sqlite3.connect('registro_portaria.db')
+        db_path = Path(__file__).resolve().parent / "registro_portaria.db"
+        return sqlite3.connect(str(db_path))
 
     def init_db(self):
         with self.get_db() as conn:

@@ -1,9 +1,25 @@
-__pycache__/
-*.pyc
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
 venv/
+.venv/
 .venv313/
-.env
-registro_portaria.db
-fotos_condutores/
-fotos_condutores/
 
+# Configurações locais, banco de dados e arquivos de mídia do usuário
+**/.env
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/fotos_condutores/
+**/haarcascades/
+
+# Modelos exportados em tempo de execução (gerados automaticamente no dispositivo)
+**/license_plate_detector_ncnn_model/
+
+# Arquivos locais de TCC, backups e documentos
+apresentação/
+backup_*.txt
+*.docx
+*.pptx
+*.pdf
