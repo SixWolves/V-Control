@@ -1,0 +1,7 @@
+customtkinter>=5.2.2
+opencv-python>=4.9.0
+pillow>=10.0.0
+ultralytics>=8.3.0
+fast-plate-ocr[onnx]
+# Opcional recomendado em Mini PCs Intel (acelera YOLOv8 via OpenVINO):
+# openvino>=2024.0.0

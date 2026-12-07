@@ -8,6 +8,7 @@ venv/
 
 # Configurações locais, banco de dados e arquivos de mídia do usuário
 **/.env
+**/vcontrol_config.json
 **/*.db
 **/*.sqlite
 **/*.sqlite3
@@ -16,6 +17,7 @@ venv/
 
 # Modelos exportados em tempo de execução (gerados automaticamente no dispositivo)
 **/license_plate_detector_ncnn_model/
+**/license_plate_detector_openvino_model/
 
 # Arquivos locais de TCC, backups e documentos
 apresentação/
